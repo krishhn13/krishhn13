@@ -1,5 +1,5 @@
 # Krishan Kumar Sah
-### 🌐 **Portfolio:** https://krishan13.vercel.app  
+### **Portfolio:** https://krishan13.vercel.app  
 
 Software Engineering Undergraduate | Backend & DSA Focus  
 Chitkara University | Class of 2027  
@@ -88,11 +88,11 @@ ReactJS, NextJS, REST APIs, Git, GitHub, Docker
 
 ## Contact & Profiles
 
-- 🌐 Portfolio: https://krishan13.vercel.app  
-- 📧 Email: krishankumarsah13@gmail.com  
-- 💼 LinkedIn: https://www.linkedin.com/in/krishn13  
-- 💻 GitHub: https://github.com/krishhn13  
-- 🧠 LeetCode: https://leetcode.com/krishn13  
+- Portfolio: https://krishan13.vercel.app  
+- Email: krishankumarsah13@gmail.com  
+- LinkedIn: https://www.linkedin.com/in/krishn13  
+- GitHub: https://github.com/krishhn13  
+- LeetCode: https://leetcode.com/krishn13  
 
 ---
 
